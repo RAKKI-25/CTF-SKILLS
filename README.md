@@ -23,8 +23,19 @@ This automatically activates `plugin.json`, all `62` skills under `skills/`, and
 
 > **AI Agent Prompt**: To have an AI agent install, wire up, verify, and learn every location automatically, paste [INSTALL_PROMPT.md](./INSTALL_PROMPT.md).
 
-### Option 2: Use via Workspace `.agents/skills` or `skills.json`
-Point `.agents/skills.json` in any project to this bundle's `skills/` directory:
+### Option 2: Install for OpenAI Codex, Claude Code, or Any `.agents/skills` Harness
+Use the included cross-platform installer (`install.ps1` on Windows, `install.sh` on macOS/Linux):
+```powershell
+# Windows: antigravity | codex | claude | agents | all
+.\install.ps1 -Target codex
+.\install.ps1 -Target all
+```
+```bash
+# macOS / Linux: antigravity | codex | claude | agents | all
+./install.sh codex
+./install.sh all
+```
+Or point `.agents/skills.json` in any project to this bundle's `skills/` directory:
 ```json
 {
   "entries": [
@@ -32,9 +43,19 @@ Point `.agents/skills.json` in any project to this bundle's `skills/` directory:
   ]
 }
 ```
-Or copy `skills/*` directly into `~/.claude/skills/` (for Claude Code) or `.agents/skills/`.
 
-### Option 3: Add the Optional `claude-red` (`79` Offensive Skills)
+### Option 3: Use with DeepSeek or Any Raw LLM / Chat / API
+Models without native `SKILL.md` auto-discovery (e.g., DeepSeek Chat, raw OpenAI/OpenRouter/Ollama APIs) can export any skill into a system prompt using [scripts/skill_prompt.py](./scripts/skill_prompt.py):
+```bash
+python scripts/skill_prompt.py --list
+python scripts/skill_prompt.py --with-rules -s solve-challenge -s ctf-web -o prompt.txt
+```
+If using `deepseek_ctf.py`, pass skills directly via `-s`:
+```bash
+python ./osint-tools/deepseek_ctf.py -c Web -s ctf-web -s offensive-sqli -f app.py -p "Find the SQLi path"
+```
+
+### Option 4: Add the Optional `claude-red` (`79` Offensive Skills)
 Clone `SnailSploit/claude-red` directly from upstream and copy `skills.claude-red.json` to `~/.gemini/config/skills.json` (merge if you already have one):
 ```bash
 git clone https://github.com/SnailSploit/claude-red ~/.claude/skills/claude-red

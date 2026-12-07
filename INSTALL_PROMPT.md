@@ -28,10 +28,16 @@ You are operating as my system administrator and CTF automation engineer. Instal
   - `skills/ctf-solver/references/` — Domain playbooks (`ctf_skills_and_solving_playbook.md`, `pwn.md`, `kernel_pwn.md`, `crypto.md`, `crypto_attacks_reference.md`, `reverse.md`, `web.md`, `forensics_misc.md`, `privesc.md`, `tools_cheat_sheet.md`, `expert_ctf_skills_2025.md`, etc.)
   - `skills/ctf-solver/scripts/` — 13 solver scripts (`pwntools_template.py`, `rsa_solver.py`, `coppersmith_solver.py`, `hnp_lattice_ecdsa.py`, `mt19937_cracker.py`, `png_crc_height_fixer.py`, `sqli_blind_binary_search.py`, `zipcrypto_cracker.py`, etc.)
 
-### B. Alternative / Cross-Tool Locations (If Not Using Antigravity Plugins)
-- Workspace skills: `<workspace>/.agents/skills/<skill>/SKILL.md` (or `<workspace>/.agents/skills.json` pointing to `skills/`)
-- Global loose skills: `~/.gemini/config/skills/<skill>/SKILL.md`
-- Workspace rules: `<workspace>/AGENTS.md` and `<workspace>/GEMINI.md`
+### B. Cross-Model Locations (Codex, Claude Code, OpenCode, DeepSeek, Raw APIs)
+- **OpenAI Codex**:
+  - Skills: `~/.codex/skills/<skill>/SKILL.md` (Windows: `%USERPROFILE%\.codex\skills\`) and `<workspace>/.agents/skills/<skill>/SKILL.md`
+  - Rules: `~/.codex/AGENTS.md` and `<workspace>/AGENTS.md` (included at repo root `AGENTS.md`)
+  - Note: Codex does not read `plugin.json` or `~/.gemini/config/skills.json`; run `./install.ps1 -Target codex` (or `./install.sh codex`) and copy/link `claude-red/Skills/<category>/*` into `~/.codex/skills/` if desired.
+- **Claude Code / OpenCode / OpenHands / `.agents` Harnesses**:
+  - Skills: `~/.claude/skills/<skill>/SKILL.md` or `<workspace>/.agents/skills/<skill>/SKILL.md` (`./install.ps1 -Target claude` or `-Target agents`)
+- **DeepSeek / Any Raw LLM or API**:
+  - Export any skill + rules into a universal system prompt via `python scripts/skill_prompt.py --with-rules -s <skill> [--with-refs]`
+  - Or pass `-s <skill>` directly to `deepseek_ctf.py` (`python ./osint-tools/deepseek_ctf.py -c <Category> -s <skill> -f <files> -p "<prompt>"`).
 
 ### C. Companion `claude-red` Store (79 Skills)
 - Clone `https://github.com/SnailSploit/claude-red.git` to:
