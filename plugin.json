@@ -2,6 +2,7 @@
   "name": "ctf-suite",
   "displayName": "CTF Solver & Competition Suite",
   "version": "1.0.0",
+  "repository": "https://github.com/RAKKI-25/CTF-SKILLS",
   "description": "Curated 62-skill CTF solving bundle covering Web, Pwn, Crypto, Reverse, Forensics, OSINT, Malware, AI/ML, Misc, and 41 competition-* specializations, plus an always-on routing index.",
   "suggestedPrompts": [
     "Triage this CTF challenge bundle and route it to the right category skill",

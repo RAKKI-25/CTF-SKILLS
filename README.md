@@ -10,16 +10,18 @@ A portable, Git-ready **Antigravity plugin & cross-tool skill bundle** containin
 ## How to Install & Use
 
 ### Option 1: Install as an Antigravity Plugin (Recommended)
-Copy or clone this repository into your global Antigravity plugins directory:
+Clone this repository directly into your global Antigravity plugins directory:
 - **Windows (PowerShell)**:
   ```powershell
-  Copy-Item -Path .\ctf-skills-bundle -Destination "$env:USERPROFILE\.gemini\config\plugins\ctf-suite" -Recurse
+  git clone https://github.com/RAKKI-25/CTF-SKILLS "$env:USERPROFILE\.gemini\config\plugins\ctf-suite"
   ```
 - **macOS / Linux**:
   ```bash
-  cp -r ./ctf-skills-bundle ~/.gemini/config/plugins/ctf-suite
+  git clone https://github.com/RAKKI-25/CTF-SKILLS ~/.gemini/config/plugins/ctf-suite
   ```
 This automatically activates `plugin.json`, all `62` skills under `skills/`, and `rules/AGENTS.md`.
+
+> **AI Agent Prompt**: To have an AI agent install, wire up, verify, and learn every location automatically, paste [INSTALL_PROMPT.md](./INSTALL_PROMPT.md).
 
 ### Option 2: Use via Workspace `.agents/skills` or `skills.json`
 Point `.agents/skills.json` in any project to this bundle's `skills/` directory:
