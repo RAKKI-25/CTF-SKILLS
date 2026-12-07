@@ -1,0 +1,27 @@
+{
+  "entries": [
+    { "path": "~/.claude/skills/claude-red/Skills/active-directory" },
+    { "path": "~/.claude/skills/claude-red/Skills/ai" },
+    { "path": "~/.claude/skills/claude-red/Skills/api" },
+    { "path": "~/.claude/skills/claude-red/Skills/auth" },
+    { "path": "~/.claude/skills/claude-red/Skills/cicd" },
+    { "path": "~/.claude/skills/claude-red/Skills/cloud" },
+    { "path": "~/.claude/skills/claude-red/Skills/container" },
+    { "path": "~/.claude/skills/claude-red/Skills/crypto" },
+    { "path": "~/.claude/skills/claude-red/Skills/exploit-dev" },
+    { "path": "~/.claude/skills/claude-red/Skills/forensics" },
+    { "path": "~/.claude/skills/claude-red/Skills/fuzzing" },
+    { "path": "~/.claude/skills/claude-red/Skills/infrastructure" },
+    { "path": "~/.claude/skills/claude-red/Skills/iot" },
+    { "path": "~/.claude/skills/claude-red/Skills/mobile" },
+    { "path": "~/.claude/skills/claude-red/Skills/network" },
+    { "path": "~/.claude/skills/claude-red/Skills/post-exploitation" },
+    { "path": "~/.claude/skills/claude-red/Skills/privesc" },
+    { "path": "~/.claude/skills/claude-red/Skills/recon" },
+    { "path": "~/.claude/skills/claude-red/Skills/social-engineering" },
+    { "path": "~/.claude/skills/claude-red/Skills/supply-chain" },
+    { "path": "~/.claude/skills/claude-red/Skills/utility" },
+    { "path": "~/.claude/skills/claude-red/Skills/web" },
+    { "path": "~/.claude/skills/claude-red/Skills/wireless" }
+  ]
+}
