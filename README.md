@@ -1,8 +1,8 @@
 # CTF Solver & Competition Suite (`ctf-suite`)
 
-A portable, Git-ready **Antigravity plugin & cross-tool skill bundle** containing **62 curated CTF skills**:
+A portable, Git-ready **Antigravity plugin & cross-tool skill bundle** containing **64 curated CTF skills**:
 - **19 Core CTF Skills**: `ctf-solver`, `solve-challenge`, `ctf-master`, `ctf-osint-master`, `ctf-web`, `ctf-pwn`, `ctf-crypto`, `ctf-reverse`, `ctf-reverse-engineering`, `ctf-forensics`, `ctf-osint`, `ctf-malware`, `ctf-ai-ml`, `ctf-misc`, `ctf-bugbounty-toolkit`, `ctf-similar-search`, `ctf-writeup`, `ctf-sandbox`, `ctf-sandbox-orchestrator`
-- **2 Supporting Security Skills**: `anti-reversing-techniques`, `osint-investigation`
+- **4 Supporting Security & OSINT Skills**: `anti-reversing-techniques`, `osint-investigation`, `osint-agent-skills`, `awesome-osint-arsenal`
 - **41 `competition-*` Specializations**: Web/API, Pwn/Reverse/Firmware, Forensics/Stego, AD/Windows/Identity, Cloud/Container, Crypto/Mobile, AI
 
 ---
@@ -19,7 +19,7 @@ Clone this repository directly into your global Antigravity plugins directory:
   ```bash
   git clone https://github.com/RAKKI-25/CTF-SKILLS ~/.gemini/config/plugins/ctf-suite
   ```
-This automatically activates `plugin.json`, all `62` skills under `skills/`, and `rules/AGENTS.md`.
+This automatically activates `plugin.json`, all `64` skills under `skills/`, and `rules/AGENTS.md`.
 
 > **AI Agent Prompt**: To have an AI agent install, wire up, verify, and learn every location automatically, paste [INSTALL_PROMPT.md](./INSTALL_PROMPT.md).
 

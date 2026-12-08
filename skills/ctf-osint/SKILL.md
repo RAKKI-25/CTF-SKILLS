@@ -197,3 +197,4 @@ Lookup usernames across gaming platforms (Steam, Xbox, PSN, MMOs) for character 
 - **VirusTotal** - File/URL reputation
 - **WHOIS** - Domain registration
 - **Wayback Machine** - Historical snapshots
+- **Awesome OSINT Arsenal (`osint-agent-skills`)** - Extended 725-tool catalog & Dorking Bible (`../osint-agent-skills/knowledge/techniques/awesome-osint-arsenal.md`, `../osint-agent-skills/knowledge/techniques/dorking-bible.md`, `python ../osint-agent-skills/scripts/search-arsenal.py -q <term>`)

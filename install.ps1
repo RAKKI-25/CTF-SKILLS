@@ -9,10 +9,11 @@ $SkillsSrc = Join-Path $RepoRoot "skills"
 
 function Copy-SkillsTo($DestDir) {
   New-Item -ItemType Directory -Force -Path $DestDir | Out-Null
-  Get-ChildItem $SkillsSrc -Directory | ForEach-Object {
+  $skillDirs = Get-ChildItem $SkillsSrc -Directory
+  $skillDirs | ForEach-Object {
     Copy-Item -Path $_.FullName -Destination (Join-Path $DestDir $_.Name) -Recurse -Force
   }
-  Write-Host "[+] Copied 62 skills to $DestDir"
+  Write-Host "[+] Copied $($skillDirs.Count) skills to $DestDir"
 }
 
 if ($Target -in @("antigravity", "all")) {

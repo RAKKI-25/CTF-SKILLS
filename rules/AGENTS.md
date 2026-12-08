@@ -16,7 +16,7 @@ Whenever solving CTF challenges, analyzing security artifacts, or installing ext
    - **Category Dispatcher**: `skills/solve-challenge/SKILL.md` (first-pass recon, CTFd/Playwright triage, category routing).
    - **Execution Runbooks**: `skills/ctf-master/SKILL.md` & `skills/ctf-osint-master/SKILL.md`.
    - **Sandbox / Competition Routing**: `skills/ctf-sandbox/SKILL.md` & `skills/ctf-sandbox-orchestrator/SKILL.md` (routes downstream to the `41` `competition-*` skills).
-   - **Category Specialists**: `ctf-web`, `ctf-pwn`, `ctf-crypto`, `ctf-reverse`, `ctf-reverse-engineering`, `ctf-forensics`, `ctf-osint`, `ctf-malware`, `ctf-ai-ml`, `ctf-misc`, `ctf-bugbounty-toolkit`, `ctf-similar-search`, `ctf-writeup`, `anti-reversing-techniques`, `osint-investigation`.
+   - **Category Specialists**: `ctf-web`, `ctf-pwn`, `ctf-crypto`, `ctf-reverse`, `ctf-reverse-engineering`, `ctf-forensics`, `ctf-osint`, `ctf-malware`, `ctf-ai-ml`, `ctf-misc`, `ctf-bugbounty-toolkit`, `ctf-similar-search`, `ctf-writeup`, `anti-reversing-techniques`, `osint-investigation`, `osint-agent-skills`, `awesome-osint-arsenal`.
 
 5. **Skill & Plugin Safety Guardrails**:
    - Before installing external skills, check existing skill folders for duplicates, audit scripts/permissions/dependencies first, and never run untrusted install scripts blindly.

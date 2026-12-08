@@ -7,7 +7,7 @@ Copy and paste the prompt below into Antigravity, Claude Code, or any compatible
 ```text
 You are operating as my system administrator and CTF automation engineer. Install, configure, learn, and verify my complete CTF & offensive security skills environment from these two repositories:
 
-1. Primary CTF Suite (62 curated skills + plugin + routing rules):
+1. Primary CTF Suite (64 curated skills + plugin + routing rules):
    https://github.com/RAKKI-25/CTF-SKILLS.git
 2. Companion Offensive Skills Store (79 skills across 23 categories):
    https://github.com/SnailSploit/claude-red.git
@@ -21,9 +21,9 @@ You are operating as my system administrator and CTF automation engineer. Instal
 - Key files inside the plugin:
   - `plugin.json` — Antigravity plugin manifest (`name: "ctf-suite"`).
   - `rules/AGENTS.md` — Always-on CTF rules & skill routing index (plain Markdown, no frontmatter).
-  - `skills/<skill>/SKILL.md` — 62 self-contained skills (1-level-deep under `skills/`):
+  - `skills/<skill>/SKILL.md` — 64 self-contained skills (1-level-deep under `skills/`):
     - 19 Core CTF skills: `ctf-solver`, `solve-challenge`, `ctf-master`, `ctf-osint-master`, `ctf-web`, `ctf-pwn`, `ctf-crypto`, `ctf-reverse`, `ctf-reverse-engineering`, `ctf-forensics`, `ctf-osint`, `ctf-malware`, `ctf-ai-ml`, `ctf-misc`, `ctf-bugbounty-toolkit`, `ctf-similar-search`, `ctf-writeup`, `ctf-sandbox`, `ctf-sandbox-orchestrator`
-    - 2 Supporting security skills: `anti-reversing-techniques`, `osint-investigation`
+    - 4 Supporting security & OSINT skills: `anti-reversing-techniques`, `osint-investigation`, `osint-agent-skills`, `awesome-osint-arsenal`
     - 41 Competition specialization skills (`competition-*`, routed downstream via `ctf-sandbox-orchestrator`)
   - `skills/ctf-solver/references/` — Domain playbooks (`ctf_skills_and_solving_playbook.md`, `pwn.md`, `kernel_pwn.md`, `crypto.md`, `crypto_attacks_reference.md`, `reverse.md`, `web.md`, `forensics_misc.md`, `privesc.md`, `tools_cheat_sheet.md`, `expert_ctf_skills_2025.md`, etc.)
   - `skills/ctf-solver/scripts/` — 13 solver scripts (`pwntools_template.py`, `rsa_solver.py`, `coppersmith_solver.py`, `hnp_lattice_ecdsa.py`, `mt19937_cracker.py`, `png_crc_height_fixer.py`, `sqli_blind_binary_search.py`, `zipcrypto_cracker.py`, etc.)
@@ -57,8 +57,8 @@ You are operating as my system administrator and CTF automation engineer. Instal
 
 ## 3. Post-Install Verification
 After installation, verify and report:
-1. Total skills discovered in `ctf-suite/skills/` (expect `62`, each containing `SKILL.md`).
-2. Total `claude-red` skills resolved via `~/.gemini/config/skills.json` (expect `79` across `23` categories, `141` total).
+1. Total skills discovered in `ctf-suite/skills/` (expect `64`, each containing `SKILL.md`).
+2. Total `claude-red` skills resolved via `~/.gemini/config/skills.json` (expect `79` across `23` categories, `143` total).
 3. Valid JSON syntax for `plugin.json` and `~/.gemini/config/skills.json`.
 4. Exact install paths on disk and confirmation that `rules/AGENTS.md` and `skills/ctf-solver/references/ctf_skills_and_solving_playbook.md` are readable.
 ```

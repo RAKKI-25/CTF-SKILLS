@@ -52,7 +52,7 @@ This reference consolidates **all installed CTF skills**, **local execution harn
 | `ctf-reverse` | `patterns*.md`, `anti-analysis*.md`, `languages*.md`, `platforms*.md`, `mba-simplification.md`, `radare2-r2pipe.md`, `unicorn-emulation.md`, `tools*.md`, `unicorn_trace_emu.py`. |
 | `ctf-reverse-engineering` | Custom VMs, binary flag decoders, patching (`SKILL.md`). |
 | `ctf-forensics` | `disk-and-memory.md`, `disk-advanced.md`, `disk-recovery.md`, `network.md`, `network-advanced.md`, `steganography.md`, `stego-image.md`, `stego-advanced*.md`, `windows.md`, `linux-forensics.md`, `signals-and-hardware.md`, `peripheral-capture.md`, `3d-printing.md`. |
-| `ctf-osint` | `geolocation-and-media.md`, `social-media.md`, `web-and-dns.md`, `tools-mcp.md`. |
+| `ctf-osint` | `geolocation-and-media.md`, `social-media.md`, `web-and-dns.md`, `tools-mcp.md`, plus `osint-agent-skills` & `awesome-osint-arsenal` (725-tool catalog + Dorking Bible + `scripts/search-arsenal.py`). |
 | `ctf-malware` | `scripts-and-obfuscation.md`, `pe-and-dotnet.md`, `c2-and-protocols.md`, `tools-mcp.md`. |
 | `ctf-ai-ml` | `adversarial-ml.md`, `llm-attacks.md`, `model-attacks.md`. |
 | `ctf-misc` | `pyjails.md`, `bashjails.md`, `encodings.md`, `encodings-advanced.md`, `audio.md`, `dns.md`, `rf-sdr.md`, `linux-privesc.md`, `ctfd-navigation.md`, `games-and-vms*.md`. |
@@ -96,7 +96,7 @@ Cloned from `https://github.com/SnailSploit/claude-red` (79 `SKILL.md` modules a
 - **Crypto / TLS**: `ctf-crypto` + `ctf-solver/references/{crypto,crypto_attacks_reference}.md` + `claude-red/Skills/crypto/offensive-*`
 - **Reverse / Malware**: `ctf-reverse` / `ctf-malware` / `ctf-reverse-engineering` + `ctf-solver/references/reverse.md`
 - **Forensics / Stego**: `ctf-forensics` + `ctf-solver/references/forensics_misc.md`
-- **OSINT**: `ctf-osint` + `ctf-osint-master` + `claude-red/Skills/recon/offensive-osint*` + `osint` MCP
+- **OSINT**: `ctf-osint` + `ctf-osint-master` + `osint-agent-skills` + `awesome-osint-arsenal` + `claude-red/Skills/recon/offensive-osint*` + `osint` MCP
 - **AI / LLM**: `ctf-ai-ml` + `claude-red/Skills/ai/offensive-ai-security`
 - **PrivEsc / Container / Cloud / AD**: `ctf-solver/references/privesc.md` + `claude-red/Skills/{privesc,container,cloud,active-directory}/offensive-*`
 
